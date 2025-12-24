@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background image */
+body {
+    min-height: 100vh;
+    background: url("https://static.vecteezy.com/system/resources/previews/013/131/262/original/blue-background-dark-blue-abstract-background-geometry-shine-and-layer-element-for-presentation-design-vector.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    padding: 12px 40px;
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;     /* center vertically */
+}
+
+/* Logo centered */
+.nav-logo img {
+    height: 100px;
+    width: auto;
+    display: block;
+    margin: 0 auto; /* center inside navbar */
+}
+
+/* Page wrapper */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Registration box */
+.registration-box {
+    background: rgba(255,255,255,0.15);
+    padding: 40px 30px;
+    border-radius: 14px;
+    backdrop-filter: blur(6px);
+    width: 350px;
+    color: white;
+    text-align: center;
+}
+
+.registration-box h1 {
+    margin-bottom: 25px;
+}
+
+/* Form fields */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+}
+
+/* Buttons */
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-buttons button[type="submit"] {
+    background-color: #0b3d91;
+    color: white;
+}
+
+.form-buttons button[type="submit"]:hover {
+    background-color: #092c6d;
+}
+
+.form-buttons button[type="reset"] {
+    background-color: #ffd369;
+    color: black;
+}
+
+.form-buttons button[type="reset"]:hover {
+    background-color: #f5c84c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .registration-box {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}

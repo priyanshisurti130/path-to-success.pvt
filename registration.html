@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register | Path to Success</title>
+    <link rel="stylesheet" href="registration-style.css">
+</head>
+<body>
+
+<!-- Navbar with logo -->
+<nav class="navbar">
+    <div class="nav-logo">
+        <img src="path to success.png" alt="Path to Success Logo">
+    </div>
+</nav>
+
+<!-- Page wrapper -->
+<div class="page-wrapper">
+
+    <div class="registration-box">
+        <h1>Registration Form</h1>
+        <form id="registrationForm">
+            <div class="form-group">
+                <input type="text" name="firstName" placeholder="First Name" required>
+            </div>
+            <div class="form-group">
+                <input type="text" name="lastName" placeholder="Last Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" name="mobile" placeholder="Mobile Number" required pattern="[0-9]{10}">
+            </div>
+            <div class="form-group">
+                <select name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+
+</div>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const formData = {
+        firstName: this.firstName.value,
+        lastName: this.lastName.value,
+        email: this.email.value,
+        mobile: this.mobile.value,
+        gender: this.gender.value
+    };
+
+    console.log("User Registration Data:", formData); // Check in browser console
+
+    alert("Your registration is complete."); // Notification
+
+    // Redirect to home page
+    window.location.href = "index.html";
+});
+</script>
+
+</body>
+</html>

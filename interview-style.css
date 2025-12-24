@@ -1,0 +1,180 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Navbar */
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    /* Transparent glass blur */
+    background: rgba(0, 0, 0, 0.3); /* semi-transparent black */
+    backdrop-filter: blur(10px);
+}
+
+/* Logo */
+.nav-logo img {
+    height: 90px;      /* 🔥 logo size control here */
+    width: auto;
+    display: block;
+}
+
+/* Nav links container */
+.nav-links {
+    display: flex;
+    gap: 22px;
+}
+/* Navbar links */
+.navbar a {
+    color: #fff; /* white text */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffd700; /* yellow on hover */
+}
+/* Background */
+body {
+    min-height: 100vh;
+    background: url("https://st5.depositphotos.com/12498898/62514/i/450/depositphotos_625149970-stock-photo-stairs-word-success-top-concept.jpg")
+        no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+/* Page wrapper with dark overlay */
+.page-wrapper {
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.65);
+    padding: 60px 20px;
+}
+
+/* Content container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+/* Titles */
+.page-title {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+/* Cards */
+.career-card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(5px);
+}
+
+.career-card h2 {
+    color: #ffd369;
+    margin-bottom: 12px;
+}
+
+.career-card ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.career-card li {
+    margin-bottom: 6px;
+}
+
+/* Action Box */
+.action-box {
+    margin-top: 50px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.action-text {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.register-btn {
+    padding: 12px 26px;
+    background: #0b3d91; /* dark blue */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: #092c6d;
+}
+
+.back-home-btn {
+    padding: 12px 26px;
+    background: #ffd369;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.back-home-btn:hover {
+    background: #f5c84c;
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-logo img {
+        height: 35px;
+    }
+}
